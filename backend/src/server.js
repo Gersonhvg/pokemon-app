@@ -22,7 +22,7 @@ app.get("/", (req, res) => {
           }
           body {
             font-family: 'Inter', sans-serif;
-            background: linear-gradient(135deg, #ecfdf5, #f0fdf4);
+            background: linear-gradient(135deg, #ecf9fd, #f0f6fd);
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -39,30 +39,26 @@ app.get("/", (req, res) => {
             transition: transform 0.2s ease, box-shadow 0.2s ease;
           }
           .card:hover {
-
             box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
           }
-
           h1 {
             font-size: 26px;
             font-weight: 700;
-            color: #064e3b;
+            color: #063e4e;
             margin-bottom: 10px;
           }
-
           p {
             color: #4b5563;
             font-size: 14px;
             margin-bottom: 20px;
           }
-
           .status {
             display: inline-flex;
             align-items: center;
             gap: 8px;
             padding: 8px 16px;
             border-radius: 999px;
-            background: #16a34a;
+            background: #1c899f;
             color: white;
             font-size: 13px;
             font-weight: 600;
@@ -71,7 +67,7 @@ app.get("/", (req, res) => {
           .dot {
             width: 8px;
             height: 8px;
-            background: #bbf7d0;
+            background: #1cf0a6;
             border-radius: 50%;
             animation: pulse 1.5s infinite;
           }
@@ -106,6 +102,6 @@ app.get("/", (req, res) => {
   `);
 });
 
-const app2=app.listen(PORT, () => {
+app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
 });
